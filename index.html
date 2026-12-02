@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8-А сыныбы — Абай атындағы мектеп</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#bastau">
+        <span class="logo-mark">8А</span>
+        <span class="logo-text">
+          <strong>8-А сыныбы</strong>
+          <small>Абай атындағы мектеп</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#bastau">Басты бет</a>
+        <a href="#okushylar">Оқушылар</a>
+        <a href="#zhetekshi">Жетекші</a>
+        <a href="#keste">Кесте</a>
+        <a href="#zhanalyktar">Жаңалықтар</a>
+        <a href="#baylanys">Байланыс</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Мәзірді ашу" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="bastau">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">2026–2027 оқу жылы</p>
+          <h1>8-А сыныбына <span>қош келдіңіз!</span></h1>
+          <p class="lead">
+            Біз — білім, достық және шығармашылықты қатар ұстайтын сыныппыз.
+            Сайттан оқушылар тізімін, сабақ кестесін және сынып жаңалықтарын көре аласыз.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#okushylar">Оқушыларды көру</a>
+            <a class="btn btn-ghost" href="#keste">Сабақ кестесі</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>24</strong>
+              <span>оқушы</span>
+            </div>
+            <div>
+              <strong>11</strong>
+              <span>пән</span>
+            </div>
+            <div>
+              <strong>5</strong>
+              <span>оқу күні</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-badge">Үздік сынып</div>
+          <h2>Біздің ұранымыз</h2>
+          <blockquote>«Білім — ең үлкен байлық»</blockquote>
+          <ul class="hero-list">
+            <li>Сынып жетекшісі: Сейітова Айгүл Нұрланқызы</li>
+            <li>Кабинет: 214</li>
+            <li>Мектеп: Абай атындағы №12 орта мектеп</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="okushylar">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Сынып құрамы</p>
+          <h2>Оқушылар тізімі</h2>
+          <p>Аты-жөні бойынша іздеп, оқушылар туралы қысқаша мәліметті көріңіз.</p>
+        </div>
+        <div class="toolbar">
+          <label class="search">
+            <input type="search" id="studentSearch" placeholder="Оқушыны іздеу..." autocomplete="off">
+          </label>
+          <p class="count" id="studentCount"></p>
+        </div>
+        <div class="student-grid" id="studentGrid"></div>
+        <p class="empty hidden" id="studentEmpty">Мұндай оқушы табылмады.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="zhetekshi">
+      <div class="container teacher-grid">
+        <div class="teacher-photo">
+          <div class="avatar-xl">АН</div>
+          <div class="photo-glow"></div>
+        </div>
+        <div>
+          <p class="eyebrow">Сынып жетекшісі</p>
+          <h2>Сейітова Айгүл Нұрланқызы</h2>
+          <p class="lead">
+            Қазақ тілі мен әдебиеті пәнінің мұғалімі, 14 жылдық еңбек өтілі бар.
+            Сыныптағы әр оқушының қабілетін ашуға және мейірімді орта құруға көмектеседі.
+          </p>
+          <div class="chips">
+            <span>Қазақ тілі</span>
+            <span>Әдебиет</span>
+            <span>Кабинет 214</span>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Электрондық пошта</dt>
+              <dd>aigul.seitova@abay-mektep.kz</dd>
+            </div>
+            <div>
+              <dt>Қабылдау уақыты</dt>
+              <dd>Сейсенбі және бейсенбі, 15:00–16:30</dd>
+            </div>
+            <div>
+              <dt>Байланыс</dt>
+              <dd>+7 (727) 345-21-08</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keste">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Оқу тәртібі</p>
+          <h2>Сабақ кестесі</h2>
+          <p>Аптаның күнін таңдап, сол күнгі сабақтарды қараңыз.</p>
+        </div>
+        <div class="days" id="dayTabs"></div>
+        <div class="table-wrap">
+          <table class="schedule">
+            <thead>
+              <tr>
+                <th>Сабақ</th>
+                <th>Пән</th>
+                <th>Мұғалім</th>
+                <th>Кабинет</th>
+                <th>Уақыт</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="zhanalyktar">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Сынып өмірі</p>
+          <h2>Жаңалықтар</h2>
+          <p>Мектеп және сынып шаралары туралы соңғы хабарламалар.</p>
+        </div>
+        <div class="news-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="baylanys">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Хабарласыңыз</p>
+          <h2>Байланыс</h2>
+          <p class="lead">
+            Ата-аналар мен қонақтарға арналған форма. Хабарламаңыз сынып жетекшісіне жіберіледі.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Мекенжай:</strong> Алматы қаласы, Абай даңғылы, 120</li>
+            <li><strong>Телефон:</strong> +7 (727) 345-21-00</li>
+            <li><strong>Пошта:</strong> 8a@abay-mektep.kz</li>
+            <li><strong>Жұмыс уақыты:</strong> дүйсенбі–жұма, 8:00–17:00</li>
+          </ul>
+        </div>
+        <form class="card form" id="contactForm" novalidate>
+          <label>
+            Аты-жөніңіз
+            <input type="text" name="name" required minlength="2" placeholder="Мысалы: Нұрлан Әлиев">
+          </label>
+          <label>
+            Электрондық пошта
+            <input type="email" name="email" required placeholder="name@example.com">
+          </label>
+          <label>
+            Тақырып
+            <select name="topic" required>
+              <option value="">Таңдаңыз</option>
+              <option>Сабақ кестесі</option>
+              <option>Оқу үлгерімі</option>
+              <option>Сынып шарасы</option>
+              <option>Басқа сұрақ</option>
+            </select>
+          </label>
+          <label>
+            Хабарлама
+            <textarea name="message" rows="4" required minlength="10" placeholder="Сұрағыңызды жазыңыз..."></textarea>
+          </label>
+          <p class="form-error hidden" id="formError"></p>
+          <button class="btn btn-primary" type="submit">Жіберу</button>
+          <p class="form-ok hidden" id="formOk">Рахмет! Хабарламаңыз қабылданды.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="newsModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Жабу">×</button>
+      <p class="eyebrow" id="modalDate"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 8-А сыныбы · Абай атындағы №12 орта мектеп</p>
+      <a href="#bastau">Жоғарыға ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
